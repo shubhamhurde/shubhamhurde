@@ -71,7 +71,9 @@ Check out my repositories for Java programming, DSA practice and backend develop
 
 ## 🛠️ Languages and Tools
 
-![My Skills](https://skillicons.dev/icons?i=java,spring,mysql,html,css,js,git,github,maven,postman,idea,vscode)
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=shubhamhurde&show_icons=true&theme=tokyonight)
+
 
 ---
 
