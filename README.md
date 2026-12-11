@@ -72,7 +72,7 @@ Check out my repositories for Java programming, DSA practice and backend develop
 ## 🛠️ Languages and Tools
 
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=shubhamhurde&show_icons=true&theme=tokyonight)
+![My Skills](https://skillicons.dev/icons?i=java,spring,mysql,html,css,js,git,github,maven,postman,idea,vscode)
 
 
 ---
@@ -81,7 +81,9 @@ Check out my repositories for Java programming, DSA practice and backend develop
 
 ![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shubhamhurde&theme=tokyonight)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubhamhurde&show_icons=true&theme=tokyonight)
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=shubhamhurde&show_icons=true&theme=tokyonight)
+
 
 ---
 
