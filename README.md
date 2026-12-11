@@ -70,7 +70,7 @@ Check out my repositories for Java programming, DSA practice and backend develop
 
 ## 🛠️ Languages and Tools
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=java,spring,mysql,html,css,js,git,github,maven,postman,idea,vscode](https://skillicons.dev/icons?i=java,spring,mysql,html,css,js,git,github,maven,postman,idea,vscode)" /> \</p>
+\<p align="left">   \<img src="![My Skills](https://skillicons.dev/icons?i=java,spring,mysql,html,css,js,git,github,maven,postman,idea,vscode)" /> \</p>
 
 ---
 
@@ -80,7 +80,7 @@ Check out my repositories for Java programming, DSA practice and backend develop
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shubhamhurde&theme=tokyonight" />
 </p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=shubhamhurde&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=shubhamhurde\&theme=tokyonight)" /> \</p>
+\<p align="center">   \<img src="![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubhamhurde&show_icons=true&theme=tokyonight)" /> \</p>
 
 ---
 
