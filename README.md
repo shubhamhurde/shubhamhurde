@@ -68,21 +68,21 @@ Check out my repositories for Java programming, DSA practice and backend develop
 
 ---
 
+
 ## 🛠️ Languages and Tools
 
-\<p align="left">   \<img src="![My Skills](https://skillicons.dev/icons?i=java,spring,mysql,html,css,js,git,github,maven,postman,idea,vscode)" /> \</p>
+![My Skills](https://skillicons.dev/icons?i=java,spring,mysql,html,css,js,git,github,maven,postman,idea,vscode)
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shubhamhurde&theme=tokyonight" />
-</p>
+![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shubhamhurde&theme=tokyonight)
 
-\<p align="center">   \<img src="![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubhamhurde&show_icons=true&theme=tokyonight&hide_border=true)" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubhamhurde&show_icons=true&theme=tokyonight)
 
 ---
 
 ⭐ Thanks for visiting my profile!
+
 
