@@ -31,9 +31,11 @@
 - HTML
 - CSS
 - JavaScript
+- React
 
 **Database**
 - MySQL
+- PostgreSQL
 
 **Tools**
 - IntelliJ IDEA
