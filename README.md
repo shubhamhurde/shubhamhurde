@@ -80,7 +80,7 @@ Check out my repositories for Java programming, DSA practice and backend develop
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shubhamhurde&theme=tokyonight" />
 </p>
 
-\<p align="center">   \<img src="![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubhamhurde&show_icons=true&theme=tokyonight)" /> \</p>
+\<p align="center">   \<img src="![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubhamhurde&show_icons=true&theme=tokyonight&hide_border=true)" /> \</p>
 
 ---
 
